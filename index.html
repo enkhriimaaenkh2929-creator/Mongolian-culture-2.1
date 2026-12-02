@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Монгол орон | Хэл • Соёл • Түүх</title>
+<style>
+:root{--navy:#17334d;--blue:#315d78;--gold:#c69a50;--cream:#f7f4ed;--ink:#26333d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,"Noto Sans",sans-serif;line-height:1.7}
+nav{position:sticky;top:0;z-index:10;background:rgba(23,51,77,.96);padding:12px 5%;display:flex;justify-content:center;gap:22px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-size:14px}nav a:hover{color:#f0cf91}
+.hero{min-height:78vh;display:flex;align-items:center;padding:9vw;color:white;background:linear-gradient(90deg,rgba(10,29,45,.82),rgba(10,29,45,.22)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero small{letter-spacing:4px;color:#f0cf91;font-weight:bold}.hero h1{font-size:clamp(44px,8vw,92px);line-height:1.05;margin:18px 0}.hero p{font-size:clamp(17px,2vw,22px);max-width:650px}
+.wrap{max-width:1120px;margin:auto;padding:70px 24px}.eyebrow{color:#9a6e2f;letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:bold}h2{color:var(--navy);font-size:clamp(28px,4vw,42px);line-height:1.2;margin:8px 0 20px}.intro{max-width:800px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:30px}.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 8px 26px #18344b12}.card img{width:100%;height:230px;object-fit:cover;display:block}.card .body{padding:24px}.card h3{color:var(--navy);margin:0 0 8px;font-size:22px}.card p{margin:0}
+.band{background:var(--navy);color:white}.band h2{color:white}.band .eyebrow{color:#edc985}
+#language{background:#000}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.fact{border:1px solid #ffffff35;border-radius:12px;padding:22px}.fact strong{display:block;color:#f0cf91;font-size:25px;margin-bottom:5px}
+.quote{font-size:clamp(22px,3vw,32px);font-weight:bold;color:var(--navy);text-align:center;max-width:850px;margin:20px auto}
+footer{background:#102638;color:#dce4e9;text-align:center;padding:35px 20px;font-size:14px}
+@media(max-width:700px){.grid,.facts{grid-template-columns:1fr}.hero{min-height:65vh}nav{gap:12px}nav a{font-size:12px}.card img{height:190px}}
+</style>
+
+<style>
+:root{--pop-gold:#ffd166;--pop-pink:#ff6f91;--pop-cyan:#65e4d6;--pop-dark:#090d16}
+body{background:var(--pop-dark);color:#f8f6f0}
+.topnav{position:sticky;top:0;z-index:50;background:rgba(9,13,22,.96);backdrop-filter:blur(12px);padding:12px 4%;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #ffffff20}
+.brand{font-weight:900;letter-spacing:1.5px;color:var(--pop-gold);text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;gap:7px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.navlinks a{color:#f5f4ef;text-decoration:none;font-size:13px;font-weight:700;padding:8px 12px;border-radius:30px;transition:.2s}
+.navlinks a:hover,.navlinks a.active{background:var(--pop-gold);color:#111521}
+.page{display:none!important;min-height:calc(100vh - 65px);animation:popin .35s ease}
+.page.active{display:block!important}
+.hero.page.active{display:flex!important}
+.hero{background-image:linear-gradient(90deg,rgba(5,14,25,.86),rgba(5,14,25,.18)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85');min-height:calc(100vh - 65px)}
+.hero h1{color:#fff;text-shadow:0 5px 25px #0008}
+.hero small{color:var(--pop-gold)}
+.wrap{max-width:1120px;margin:0 auto;padding:clamp(45px,7vw,85px) 24px;background:#111927;color:#f8f6f0}
+.band{background:radial-gradient(circle at 90% 10%,#69304d 0,transparent 28%),linear-gradient(135deg,#102b43,#080d16 80%);color:#f8f6f0}
+.band .wrap{background:transparent}
+h2{color:var(--pop-gold);font-size:clamp(30px,5vw,48px)}
+.eyebrow{color:var(--pop-pink);letter-spacing:3px}
+.grid{gap:24px}
+.card{background:linear-gradient(145deg,#fff,#f4f0e8);border:1px solid #ffffff80;border-radius:20px;box-shadow:0 16px 40px #0005;transition:transform .22s,box-shadow .22s}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 48px #0007}
+.card h3{color:#18334b}
+.card p{color:#394a58}
+#language{background:#050608}
+#language .wrap{background:transparent}
+.facts{gap:15px}
+.fact{background:linear-gradient(135deg,#1d4560,#172131);border:1px solid #65e4d655;border-radius:16px;padding:23px;color:#f7f6f1}
+.fact strong{color:var(--pop-cyan)}
+.quote{color:var(--pop-gold)}
+footer{background:#070a10;color:#c8d1dc;border-top:1px solid #ffffff1c}
+@keyframes popin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:720px){.topnav{align-items:flex-start;flex-direction:column;gap:8px}.navlinks{justify-content:flex-start;gap:5px}.navlinks a{font-size:12px;padding:7px 9px}.hero{min-height:78vh}.grid{grid-template-columns:1fr}}
+</style>
+<script>
+function openPage(id){
+  const chosen=document.getElementById(id)||document.getElementById('home');
+  document.querySelectorAll('.page').forEach(el=>el.classList.remove('active'));
+  chosen.classList.add('active');
+  document.querySelectorAll('.navlinks a').forEach(a=>a.classList.toggle('active',a.dataset.page===id));
+  window.scrollTo(0,0);
+  if(location.hash!=='#'+id) history.pushState({page:id},'', '#'+id);
+}
+document.addEventListener('DOMContentLoaded',()=>{
+ document.querySelectorAll('.navlinks a,.brand').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openPage(a.dataset.page)}));
+ const initial=location.hash.slice(1); if(initial&&document.getElementById(initial)) openPage(initial); else openPage('home');
+ window.addEventListener('popstate',()=>openPage(location.hash.slice(1)||'home'));
+});
+</script>
+
+</head>
+<body>
+<nav class="topnav">
+<a class="brand" href="#home" data-page="home">МОНГОЛ ОРОН</a>
+<div class="navlinks">
+<a href="#about" data-page="about">Танилцуулга</a><a href="#language" data-page="language">Хэл бичиг</a><a href="#history" data-page="history">Түүх</a><a href="#culture" data-page="culture">Соёл</a><a href="#customs" data-page="customs">Ёс заншил</a><a href="#nature" data-page="nature">Байгаль</a>
+</div></nav>
+<header class="hero page active" id="home">
+<div><small>ТАЛ НУТГИЙН ӨВ • НҮҮДЭЛЧДИЙН ӨЛГИЙ</small><h1>МОНГОЛ<br>ОРОН</h1><p>Эртний түүх, өвөрмөц хэл бичиг, нүүдэлчин соёл, уудам байгальтай Монгол Улстай танилцаарай.</p></div>
+</header>
+<section class="wrap page" id="about">
+<div class="eyebrow">01 / Танилцуулга</div><h2>Монгол Улстай танилцъя</h2>
+<p class="intro">Монгол Улс нь Ази тивийн төв хэсэгт, Орос болон БНХАУ-ын дунд оршдог далайд гарцгүй улс юм. Нийслэл хот нь Улаанбаатар. Өргөн уудам тал, өндөр уулс, говь цөл, ой тайга, цэнгэг нуурууд нь Монгол орны байгалийн өнгө төрхийг бүрдүүлдэг. Монголчууд байгальтайгаа зохицон амьдарч ирсэн нүүдэлчин уламжлалтай.</p>
+<div class="facts"><div class="fact"><strong>Улаанбаатар</strong>Нийслэл хот</div><div class="fact"><strong>Монгол хэл</strong>Төрийн албан ёсны хэл</div><div class="fact"><strong>Нүүдэлчин өв</strong>Түүх, амьдралын хэв маяг</div></div>
+</section>
+<section class="band page" id="language"><div class="wrap">
+<div class="eyebrow">02 / Хэл бичиг</div><h2>Хэл, бичиг үсэг</h2>
+<div class="grid">
+<article class="card"><div class="body"><h3>Монгол хэл</h3><p>Монгол хэл бол Монгол Улсын төрийн албан ёсны хэл бөгөөд ард түмний түүх, сэтгэлгээ, уламжлалыг илэрхийлдэг чухал өв юм.</p></div></article>
+<article class="card"><div class="body"><h3>Кирилл ба монгол бичиг</h3><p>Өнөөдөр кирилл үсгийг өргөн хэрэглэдэг. Уламжлалт монгол бичгийг дээрээс доош бичиж, мөрийг зүүнээс баруун тийш чиглүүлдэг.</p></div></article>
+</div></div></section>
+<section class="wrap page" id="history">
+<div class="eyebrow">03 / Өнгөрсөн үе</div><h2>Монголын түүх</h2>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80" alt="Уулсын байгаль"><div class="body"><h3>Их Монгол Улс</h3><p>1206 онд Тэмүжин Их Монгол Улсыг байгуулж, Чингис хаан цол хүртсэн. XIII зуунд Монголын эзэнт гүрэн Евразийн өргөн уудам нутагт нөлөөгөө тогтоосон.</p></div></article>
+<article class="card"><div class="body"><h3>Орчин үеийн Монгол</h3><p>1911 онд Монголчууд тусгаар тогтнолоо сэргээн тунхагласан. 1990 онд ардчилсан өөрчлөлт эхэлж, 1992 онд шинэ Үндсэн хууль батлагдсан.</p></div></article>
+</div></section>
+<section class="band page" id="culture"><div class="wrap">
+<div class="eyebrow">04 / Өв уламжлал</div><h2>Соёл, урлаг</h2>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=80" alt="Хөгжим тоглож буй хүн"><div class="body"><h3>Хөгжмийн өв</h3><p>Морин хуурын аялгуу, уртын дууны цээл хоолой, хөөмийн өвөрмөц авиа нь Монголын хөгжмийн соёлыг илтгэнэ.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=80" alt="Уудам байгаль"><div class="body"><h3>Нүүдэлчин ахуй</h3><p>Монгол гэр нь нүүдэлчин амьдралд тохирсон уламжлалт сууц юм. Дээл, эсгий урлал, хээ угалз нь үндэсний өв соёлын нэг хэсэг.</p></div></article>
+</div></div></section>
+<section class="wrap page" id="customs">
+<div class="eyebrow">05 / Өдөр тутмын уламжлал</div><h2>Ёс заншил, баяр наадам</h2>
+<div class="grid">
+<article class="card"><div class="body"><h3>Зочломтгой зан</h3><p>Монголчууд зочдоо цай, идээ ундаагаар дайлж хүндэтгэдэг. Ахмад настнаа хүндлэх, мэндлэх ёсыг эрхэмлэдэг.</p></div></article>
+<article class="card"><div class="body"><h3>Цагаан сар</h3><p>Билгийн тооллын шинэ жилийг угтдаг уламжлалт баяр. Энэ үеэр хүмүүс ах дүү, төрөл садандаа зочилж, золгон мэндэлдэг.</p></div></article>
+<article class="card"><div class="body"><h3>Үндэсний их баяр наадам</h3><p>Жил бүрийн 7 дугаар сарын 11–13-нд тэмдэглэдэг. Бөх барилдах, хурдан морь уралдах, сур харвах гурван наадамтай.</p></div></article>
+<article class="card"><div class="body"><h3>Үндэсний хоол</h3><p>Бууз, хуушуур, хорхог, боодог, цуйван зэрэг хоол, ааруул, өрөм, айраг зэрэг цагаан идээ түгээмэл.</p></div></article>
+</div></section>
+<section class="band page" id="nature"><div class="wrap">
+<div class="eyebrow">06 / Аялал жуулчлал</div><h2>Байгаль, үзэсгэлэнт газрууд</h2>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1000&q=80" alt="Элсэн манхан"><div class="body"><h3>Говь</h3><p>Элсэн манхан, хад асга, үлэг гүрвэлийн олдвороороо алдартай.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=80" alt="Нуур, уулс"><div class="body"><h3>Хөвсгөл нуур</h3><p>Тунгалаг ус, тайгын байгалиараа онцлог үзэсгэлэнт нуур.</p></div></article>
+</div></div></section>
+<section class="wrap"><p class="quote">“Монгол орон — баялаг түүх, өвөрмөц соёл, уудам байгалийн өлгий.”</p><p style="text-align:center">Өв соёлоо хадгалж, дэлхий нийтэд таниулцгаая!</p></section>
+<footer>МОНГОЛ ОРОН • ХЭЛ • СОЁЛ • ТҮҮХ • ЁС ЗАНШИЛ</footer>
+</body></html>
